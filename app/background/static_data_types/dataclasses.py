@@ -3,6 +3,7 @@ from enum import Enum
 import socket
 import datetime
 from background.mc_protocol.varint import VarInt
+from background.subprocess_handler.subprocess import Terminal
 from uuid import UUID
 import json
 
@@ -27,6 +28,7 @@ class ServerInfo:
     server_name:str
     server_address:tuple[str, ...]
     status:State
+    terminal:Terminal
 
 @dataclass
 class ClientInfo:

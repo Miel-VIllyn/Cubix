@@ -108,6 +108,10 @@ class Client:
             self.handle_offline(proxy)
 
 
+# #########
+# TEST CASE
+# #########
+
 # testserver is hosted on the local PC
 # minecraft client sends trafic to the server this is hosted on
 # and that server redirects the trafic to the testserver
