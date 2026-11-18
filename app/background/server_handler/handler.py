@@ -3,6 +3,12 @@ from background.subprocess_handler.subprocess import Terminal
 from background.static_data_types.dataclasses import ServerInfo, State
 import datetime
 
+"""
+handle server install inside the server class
+to prevent handoff issues with data comming from
+the installer, and is meant to be used globally inside the server class.
+"""
+
 class Server:
     def __init__(self, name:str, address:tuple[str, ...]) -> None:
         self.data_obj = ServerInfo(
